@@ -1,0 +1,14 @@
+[
+    {
+        "Name": "Uche",
+        "Balance": "5000",
+        "AccNo": 2345,
+        "Is_Active": true
+    },
+    {
+        "Name": "Ironuru",
+        "Balance": "3000",
+        "AccNo": 6789,
+        "Is_Active": false
+    }
+]
